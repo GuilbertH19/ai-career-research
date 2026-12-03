@@ -10,6 +10,7 @@ export default defineConfig({
   themeConfig: {
     nav: [
       { text: 'Home', link: '/' },
+      { text: 'Plan', link: '/plan' },
       { text: 'AI Careers', link: '/careers/' },
       { text: 'Skills', link: '/skills/' },
       { text: 'Industry Trends', link: '/industry-trends/' },
